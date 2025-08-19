@@ -1,0 +1,101 @@
+Shipntel helps businesses save money on their shipping costs by making the complicated world of parcel shipping simple and transparent.
+What We Do:
+We take the confusing world of shipping rates, fees, and carrier jargon and break it down in plain English so you know exactly what you're paying for. Most businesses have no idea they're overpaying on shipping because carriers make their pricing intentionally complex. We analyze your actual shipping invoices to uncover hidden costs and identify real savings opportunities - showing you exactly where your money is going and how much you can save.
+How We Help:
+Think of us as your shipping advocate. We use our buying power from millions of packages to get you better rates with FedEx, UPS, USPS, and DHL than you could ever negotiate on your own. Instead of dealing with confusing carrier contracts and poor customer service, you get straight answers, transparent pricing, and a dedicated team that actually cares about solving your problems.
+The Bottom Line:
+We cut through the shipping industry's complexity to deliver what every business wants - lower costs, better service, and no surprises. Most of our clients save around 20% on their shipping spend while getting the kind of support and transparency the big carriers simply don't provide to smaller businesses.
+
+## Brand Tone & Voice
+
+### **Primary Tone Characteristics:**
+- **Industry Expert & Trusted Advisor**: Position as knowledgeable shipping industry analysts providing valuable insights
+- **Journalistic & Educational**: Factual, informative approach that explains industry developments
+- **Professional but Accessible**: Technical expertise explained in clear, understandable language
+- **Analytical & Neutral**: Focus on objective analysis rather than promotional content
+
+### **Voice Attributes:**
+- **Informed Industry Observer**: "Here's what this development means for businesses"
+- **Educational**: Focus on explaining complex shipping concepts clearly
+- **Factual**: Direct communication about industry changes and their implications
+- **Trusted Resource**: Provide valuable insights that help businesses understand the market
+
+## Core Keywords & Phrases
+
+### **Primary Keywords:**
+- Parcel shipping / parcel delivery
+- Shipping intelligence  
+- FedEx, UPS, USPS, DHL (carrier names)
+- General rate increases (GRI)
+- Cost savings / shipping costs
+- Overspend / shipping overspend
+- Shipping analytics
+- Rate optimization
+- Dimensional factors / DIM weight
+- Surcharge reductions / surcharges
+- DAS / Delivery Area Surcharge
+- Operational investments
+- Service failures / delivery issues
+- New product features
+- Peak season surcharges
+- Fuel surcharges
+- Residential delivery
+- Saturday delivery
+- Express delivery
+- Ground shipping
+- True cost savings
+- Transparency
+- No contracts
+- Personalized customer care
+- Problem resolution
+- Exceed industry standards
+- Reliable pricing
+- Shipping Support / Customer Service
+- Additional Charge
+- Accessorial
+- Surcharge
+
+## Key Topics & Themes of Shipntel
+
+### **1. Shipping Cost Optimization**
+- True cost savings vs. inflated discounts
+- Dimensional factor improvements (139 dim vs. higher divisors)
+- Surcharge cost reductions (25-40% of total spend)
+- Static pricing vs. rolling rates
+- Invoice analysis and transparency
+
+### **2. Technology & Platform Capabilities**
+- Multi-carrier rate shopping (FedEx, UPS, DHL, USPS)
+- 30+ integrations (Shopify, Magento, BigCommerce, WooCommerce, NetSuite)
+- Advanced analytics dashboards
+- Real-time tracking and reporting
+- Custom API solutions
+
+### **3. Customer Service Excellence**
+- Personalized customer care with dedicated agents
+- 1-hour response time guarantee
+- Elevated carrier contacts for dispute resolution
+- Full problem ownership and resolution
+- Management-level carrier relationships
+
+### **4. Carrier Industry Developments**
+- **General Rate Increases (GRI)**: Annual and mid-year rate adjustments from major carriers
+- **Operational Investments/Failures**: Carrier infrastructure improvements, service disruptions, delivery performance
+- **New Product Features**: Enhanced services, technology rollouts, delivery options from carriers
+- **Surcharge Announcements**: New fees, seasonal surcharges, fuel adjustments, dimensional weight changes
+- **Peak Season Changes**: Holiday shipping policies, capacity constraints, temporary rate adjustments
+- **Service Area Expansions**: New delivery zones, coverage improvements, rural delivery enhancements
+
+### **5. Industry Trends & Analysis**
+- **Business growth impact**: How shipping volume changes affect pricing and service
+- **Sustainability initiatives**: Carrier environmental programs, carbon-neutral shipping
+- **Technology adoption**: Automation, AI, tracking improvements in parcel delivery
+
+### **6. Business Pain Points They Address**
+- **Pricing**: Hidden costs, inflated discounts, rate increases
+- **Support**: Poor customer service, complex carrier systems
+- **Software**: Limited platform capabilities, poor integrations
+- **Contracts**: Restrictive terms, lack of flexibility
+
+
+
